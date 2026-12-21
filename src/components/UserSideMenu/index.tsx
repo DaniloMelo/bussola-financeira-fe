@@ -16,6 +16,10 @@ export default function UserSideMenu() {
       itemName: "Meu perfil",
       links: [
         {
+          linkName: "Gerenciar Renda",
+          linkHref: "/user/incoming",
+        },
+        {
           linkName: "Alterar dados cadastrais",
           linkHref: "/user/profile",
         },
