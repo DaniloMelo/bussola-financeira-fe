@@ -27,7 +27,7 @@ export default function SideMenuItem({
       className={`${isSideMenuOpen ? "flex flex-col border-b mb-6 border-secondary-border dark:border-secondary-border" : "hidden"}`}
     >
       <p
-        className="flex items-center gap-2 cursor-pointer pl-4 mb-1 font-bold"
+        className="flex items-center gap-2 cursor-pointer pl-4 mb-2 font-bold"
         onClick={() => setIsSideMenuItemOpen((prev) => !prev)}
       >
         {itemName}
